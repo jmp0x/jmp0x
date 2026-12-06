@@ -7,6 +7,18 @@
 ```rust
 struct Dev {
     alias: &'static str, // "jmp0x"
-    focus: [&'static str; 3], // ["Game Engine", "Systems", "WinAPI"]
+    interests: [&'static str; 4],
+    languages: [&'static str; 2],
 }
+
+const ME: Dev = Dev {
+    alias: "jmp0x",
+    interests: [
+        "Systems",
+        "Game Engine",
+        "WinAPI",
+        "Reverse Engineering",
+    ],
+    languages: ["C++", "Rust"],
+};
 ```
