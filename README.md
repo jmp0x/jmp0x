@@ -1,3 +1,7 @@
+# jmp0x
+### Systems / Low-level / Game Engine
+
+Building things close to the metal.
 <p align="left">
   <img src="https://img.shields.io/badge/Stack-black?style=for-the-badge" alt="Stack" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=black" alt="C++" />
